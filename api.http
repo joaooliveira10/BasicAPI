@@ -1,0 +1,61 @@
+### User API Tests
+
+###
+
+### 1. Get User by ID
+GET https://localhost:7262/api/user/1
+Accept: application/json
+
+###
+
+### 2. Get All Users
+GET https://localhost:7262/api/user
+Accept: application/json
+
+###
+
+### 3. Create User
+POST https://localhost:7262/api/user
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "age": 30
+}
+
+###
+
+### 4. Update User by ID
+PUT https://localhost:7262/api/user/1
+Content-Type: application/json
+
+{
+  "name": "John Doe Updated",
+  "age": 31
+}
+
+###
+
+### 5. Change User Password
+PUT https://localhost:7262/api/user
+Content-Type: application/json
+
+{
+  "password": "newPassword123"
+}
+
+###
+
+### 6. Delete User
+DELETE https://localhost:7262/api/user
+Accept: application/json
+
+###
+
+### Device API Tests
+
+###
+
+### 1. Get Device by ID
+GET https://localhost:7262/api/device/1
+Accept: application/json
